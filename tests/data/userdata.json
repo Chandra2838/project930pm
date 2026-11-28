@@ -1,0 +1,23 @@
+{
+  "logindata" :[
+
+    {
+        "username" : "chandra",
+        "password" : "chandra23"
+    },
+
+        {
+        "username" : "shekhar",
+        "password" : "shekhar23"
+    }
+    ,
+
+        {
+        "username" : "sharmma",
+        "password" : "sharma23"
+    }
+
+  ]
+
+
+}
